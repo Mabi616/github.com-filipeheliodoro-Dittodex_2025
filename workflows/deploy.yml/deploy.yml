@@ -1,0 +1,20 @@
+name: FTP Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ftp-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      - name: FTP Deploy
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ ftp.antrob.eu }}
+          username: ${{ u506280443.andfil }}
+          password: ${{ >QaBB1sdV$[KDz8P }}
+          server-dir: /
